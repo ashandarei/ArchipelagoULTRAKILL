@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "repository": "TRPG0/ArchipelagoULTRAKILL",
+  "game": "ULTRAKILL",
+  "module": "ultrakill",
+  "releases": [
+    {
+      "tag": "3.5.7",
+      "asset": "ultrakill.apworld",
+      "sha256": "b20bebc58dc58d9326fbad74835a3da9bc3ce2f201a81b4e63e023fc96e8f435",
+      "world_version": "3.5.7"
+    },
+    {
+      "tag": "3.5.6",
+      "asset": "ultrakill.apworld",
+      "sha256": "8c14832b9d70427c7a0f42187df7603e87be4db072ac56655893659709ada622",
+      "world_version": "3.5.6"
+    }
+  ]
+}
